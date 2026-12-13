@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameHub</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">GAME<span>HUB</span></a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#games">Games</a></li>
+                <li class="nav-item"><a class="nav-link" href="#mini">Mini Games</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="hero" id="home">
+    <div class="container">
+        <p class="subtitle">WELCOME TO GAMEHUB</p>
+        <h1>PLAY BEYOND<br><span>LIMITS.</span></h1>
+        <p class="description">
+            Discover legendary games, explore new worlds
+            and enjoy endless adventures.
+        </p>
+        <a href="#games" class="main-btn">Explore Games ↗</a>
+        <a href="#mini" class="second-btn">Play Now</a>
+
+        <div class="stats">
+            <div><h3>06</h3><p>Featured Games</p></div>
+            <div><h3>03</h3><p>Mini Games</p></div>
+            <div><h3>∞</h3><p>Fun Moments</p></div>
+        </div>
+    </div>
+</header>
+
+<section class="games-section" id="games">
+    <div class="container">
+        <p class="subtitle">THE COLLECTION</p>
+        <h2>Popular <span>Games</span></h2>
+        <p class="description">Find a world worth getting lost in.</p>
+
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search for a game...">
+        </div>
+
+        <div class="filters">
+            <button class="filter active" data-filter="all">All Games</button>
+            <button class="filter" data-filter="adventure">Adventure</button>
+            <button class="filter" data-filter="action">Action</button>
+            <button class="filter" data-filter="creative">Creative</button>
+            <button class="filter" data-filter="favorites">♡ Favorites</button>
+        </div>
+
+        <div class="row g-4" id="gameList">
+
+            <div class="col-md-6 col-lg-4 game-item" data-name="minecraft" data-category="creative adventure">
+                <div class="game-card">
+                    <img src="minecraft.png" alt="Minecraft">
+                    <div class="game-info">
+                        <h3>Minecraft</h3>
+                        <p>Build and explore your own world.</p>
+                        <button class="favorite">♡ Favorite</button>
+                        <a href="https://www.minecraft.net/" target="_blank">Explore ↗</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 game-item" data-name="gta v" data-category="action adventure">
+                <div class="game-card">
+                    <img src="gta-v.png" alt="GTA V">
+                    <div class="game-info">
+                        <h3>GTA V</h3>
+                        <p>Explore a huge city full of stories.</p>
+                        <button class="favorite">♡ Favorite</button>
+                        <a href="https://www.rockstargames.com/gta-v" target="_blank">Explore ↗</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 game-item" data-name="fortnite" data-category="action">
+                <div class="game-card">
+                    <img src="fortnite.png" alt="Fortnite">
+                    <div class="game-info">
+                        <h3>Fortnite</h3>
+                        <p>Jump into colorful adventures.</p>
+                        <button class="favorite">♡ Favorite</button>
+                        <a href="https://www.fortnite.com/" target="_blank">Explore ↗</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 game-item" data-name="roblox" data-category="creative adventure">
+                <div class="game-card">
+                    <img src="roblox.png" alt="Roblox">
+                    <div class="game-info">
+                        <h3>Roblox</h3>
+                        <p>Discover experiences made by players.</p>
+                        <button class="favorite">♡ Favorite</button>
+                        <a href="https://www.roblox.com/" target="_blank">Explore ↗</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 game-item" data-name="red dead redemption 2" data-category="adventure action">
+                <div class="game-card">
+                    <img src="red-dead.png" alt="Red Dead Redemption 2">
+                    <div class="game-info">
+                        <h3>Red Dead Redemption 2</h3>
+                        <p>Explore a rich western world.</p>
+                        <button class="favorite">♡ Favorite</button>
+                        <a href="https://www.rockstargames.com/reddeadredemption2" target="_blank">Explore ↗</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 game-item" data-name="god of war" data-category="action adventure">
+                <div class="game-card">
+                    <img src="god-of-war.png" alt="God of War">
+                    <div class="game-info">
+                        <h3>God of War</h3>
+                        <p>Enter a myth-inspired adventure.</p>
+                        <button class="favorite">♡ Favorite</button>
+                        <a href="https://www.playstation.com/games/god-of-war/" target="_blank">Explore ↗</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="mini-section" id="mini">
+    <div class="container">
+        <p class="subtitle">TAKE A QUICK BREAK</p>
+        <h2>Mini <span>Games</span></h2>
+
+        <div class="row g-4 mt-3">
+            <div class="col-md-4">
+                <div class="mini-card">
+                    <h3>Star Catcher ⭐</h3>
+                    <p>Catch the stars and collect points.</p>
+                    <button onclick="startStars()">Start Game</button>
+                    <p id="starScore">Score: 0</p>
+                    <div id="starArea">⭐</div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="mini-card">
+                    <h3>Memory Quest 🧠</h3>
+                    <p>Test your memory with a quick challenge.</p>
+                    <button onclick="startMemory()">Start Game</button>
+                    <div id="memoryArea"></div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="mini-card">
+                    <h3>Neon Runner ⚡</h3>
+                    <p>Jump over obstacles and keep going.</p>
+                    <button onclick="startRunner()">Start Game</button>
+                    <p id="runnerMessage">Ready?</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="about-section" id="about">
+    <div class="container">
+        <p class="subtitle">ABOUT GAMEHUB</p>
+        <h2>One Place.<br><span>Endless Worlds.</span></h2>
+        <p>Discover popular games, explore adventures and enjoy fun mini games.</p>
+    </div>
+</section>
+
+<footer>
+    <h3>GAME<span>HUB</span></h3>
+    <p>Made for players, powered by imagination.</p>
+    <p>© 2026 GAMEHUB</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
